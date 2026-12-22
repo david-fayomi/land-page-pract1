@@ -1,0 +1,103 @@
+*{
+    margin: 0px;
+}
+
+.top{
+    background-color: #1F2937;
+    padding: 20px 100px;
+    color: white;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.links {
+    display: flex;
+    gap: 50px;
+}
+
+.one{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0px;
+}
+
+.one .sign h1{
+    color: #F9FAF8;
+}
+
+.one .sign p{
+    color: #E5E7EB;
+}
+
+.sign h1{
+    margin: 20px 0px;
+}
+
+.sign p{
+    margin: 20px 0px;
+}
+
+.sign div{
+    margin: 20px;
+}
+
+.six{
+    background-color: #3882F6;
+    border-radius: 10px;
+    text-align: center;
+    width: 150px;
+    height: 30px;
+    align-items: center;
+}
+
+.three{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.three div{
+    padding: 20px 0px;
+}
+
+.two{
+    color: #1F2937;
+    justify-items: center;
+    padding: 20px;
+}
+
+.four{
+    background-color: #E5E7EB;
+    font-size: 20px;
+    font-style: italic;
+    padding: 50px;
+}
+
+.four h2{
+    color: #1F2937;
+    font-weight: 300;
+}
+
+.five{
+    background-color: #3882F6;
+    color: #F9FAF8;
+    margin: 100px;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    height: 80px;
+}
+
+.footer{
+    background-color: #1F2937;
+    color: #F9FAF8;
+    padding: 20px;
+    text-align: center;
+}
